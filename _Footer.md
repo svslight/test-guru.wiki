@@ -1,0 +1,1 @@
+![](https://github.com/svslight/test-guru/raw/master/tmp/ER_model_diagram.png)
